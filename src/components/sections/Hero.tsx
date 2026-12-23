@@ -15,7 +15,7 @@ export const Hero: React.FC = () => {
 
   useEffect(() => {
     setTypedText('');
-    const text = isZh ? 'AI产品经理' : 'AI Product Manager';
+    const text = isZh ? 'AI 产品与解决方案' : 'AI Product & Solutions';
     let index = 0;
     const timer = setInterval(() => {
       if (index < text.length) {
