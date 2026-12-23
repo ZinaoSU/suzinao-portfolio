@@ -109,8 +109,8 @@ export const Contact: React.FC = () => {
                   size="lg"
                   onClick={() => {
                     const a = document.createElement('a');
-                    a.href = assetUrl('/苏梓铙27届-数据分析与人工智能硕士-产品经理.pdf');
-                    a.download = '苏梓铙27届-数据分析与人工智能硕士-产品经理.pdf';
+                    a.href = assetUrl('/苏梓铙27届-人工智能硕士-AI产品经理.pdf');
+                    a.download = '苏梓铙27届-人工智能硕士-AI产品经理.pdf';
                     a.click();
                   }}
                 >

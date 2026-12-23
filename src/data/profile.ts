@@ -16,14 +16,14 @@ export interface Profile {
 export const profile: Profile = {
   name: 'Su Zinao',
   nameZh: '苏梓铙',
-  title: 'Product Manager / AI Product',
-  titleZh: '产品经理 / AI产品',
+  title: 'AI Product & Solutions',
+  titleZh: 'AI 产品与解决方案',
   location: 'Hong Kong',
   phone: '18948666031',
   email: 'suzinao.apply@gmail.com',
   whatsapp: '+852 84956448',
   mbti: 'ENTJ',
   hobbies: ['Hiking', 'Swimming', 'Cooking'],
-  summary: 'Passionate about the intersection of AI and product, dedicated to transforming cutting-edge AI technology into user-loved product solutions.',
-  summaryZh: '热爱AI与产品交叉领域，致力于将AI技术转化为用户喜爱的产品解决方案。',
+  summary: 'Bridging AI product definition and B2B solution delivery — turning cutting-edge AI into measurable business value.',
+  summaryZh: '专注 AI 产品定义与 B 端解决方案落地，把前沿 AI 技术转化为可交付、可衡量的业务价值。',
 };

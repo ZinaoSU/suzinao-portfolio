@@ -9,7 +9,7 @@ import { assetUrl } from '../../utils/assets';
 export const Hero: React.FC = () => {
   const { t, i18n } = useTranslation();
   const [typedText, setTypedText] = useState('');
-  const fullText = i18n.language === 'zh' ? 'AI产品经理' : 'AI Product Manager';
+  const fullText = i18n.language === 'zh' ? 'AI 产品与解决方案' : 'AI Product & Solutions';
 
   const isZh = i18n.language === 'zh';
 
@@ -132,8 +132,8 @@ export const Hero: React.FC = () => {
             size="lg"
             onClick={() => {
               const a = document.createElement('a');
-              a.href = assetUrl('/苏梓铙27届-数据分析与人工智能硕士-产品经理.pdf');
-              a.download = '苏梓铙27届-数据分析与人工智能硕士-产品经理.pdf';
+              a.href = assetUrl('/苏梓铙27届-人工智能硕士-AI产品经理.pdf');
+              a.download = '苏梓铙27届-人工智能硕士-AI产品经理.pdf';
               a.click();
             }}
           >

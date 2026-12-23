@@ -1,14 +1,14 @@
 {
   "profile": {
     "name": "苏梓铙",
-    "title": "产品经理 / AI产品",
+    "title": "AI 产品与解决方案",
     "location": "香港",
     "phone": "18948666031",
     "email": "suzinao.apply@gmail.com",
     "whatsapp": "+852 84956448",
     "mbti": "ENTJ",
     "hobbies": ["Hiking", "Swimming", "Cooking"],
-    "summary": "热爱AI与产品交叉领域，致力于将AI技术转化为用户喜爱的产品解决方案。"
+    "summary": "专注 AI 产品定义与 B 端解决方案落地，把前沿 AI 技术转化为可交付、可衡量的业务价值。"
   },
   "nav": {
     "home": "首页",
@@ -26,8 +26,8 @@
   },
   "hero": {
     "greeting": "你好，我是",
-    "role": "AI产品经理",
-    "description": "专注将前沿AI技术转化为用户喜爱的产品解决方案",
+    "role": "AI 产品与解决方案",
+    "description": "专注 AI 产品定义与 B 端解决方案落地，把前沿 AI 技术转化为可交付、可衡量的业务价值",
     "cta": "了解更多",
     "downloadCV": "下载简历"
   },

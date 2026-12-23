@@ -1,14 +1,14 @@
 {
   "profile": {
     "name": "Su Zinao",
-    "title": "Product Manager / AI Product",
+    "title": "AI Product & Solutions",
     "location": "Hong Kong",
     "phone": "18948666031",
     "email": "suzinao.apply@gmail.com",
     "whatsapp": "+852 84956448",
     "mbti": "ENTJ",
     "hobbies": ["Hiking", "Swimming", "Cooking"],
-    "summary": "Passionate about the intersection of AI and product, dedicated to transforming cutting-edge AI technology into user-loved product solutions."
+    "summary": "Bridging AI product definition and B2B solution delivery — turning cutting-edge AI into measurable business value."
   },
   "nav": {
     "home": "Home",
@@ -26,8 +26,8 @@
   },
   "hero": {
     "greeting": "Hello, I'm",
-    "role": "AI Product Manager",
-    "description": "Focused on transforming cutting-edge AI technology into user-loved product solutions",
+    "role": "AI Product & Solutions",
+    "description": "Focused on AI product definition and B2B solution delivery — turning cutting-edge AI into measurable business value",
     "cta": "Learn More",
     "downloadCV": "Download CV"
   },
